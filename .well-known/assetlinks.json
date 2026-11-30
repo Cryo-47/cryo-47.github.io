@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.cryo_47.twa",
-        "sha256_cert_fingerprints": ["9A:99:43:A9:1F:55:2F:1F:82:A4:09:1C:1E:9C:AD:D6:1A:3E:C0:C1:21:B6:5D:5C:25:F1:5C:31:40:C1:63:8D"]
+        "sha256_cert_fingerprints": ["74:C6:BC:44:47:19:72:D2:76:E2:10:56:AB:79:4D:BA:56:8A:BD:8F:20:73:6A:53:5D:7B:42:16:58:AF:8A:83"]
       }
     }]
