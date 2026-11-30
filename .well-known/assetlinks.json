@@ -1,14 +1,8 @@
-[
-  {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "io.github.cryo_47.scanf.twa",
-      "sha256_cert_fingerprints": [
-        "AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99:AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99"
-      ]
-    }
-  }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.cryo_47.twa",
+        "sha256_cert_fingerprints": ["9A:99:43:A9:1F:55:2F:1F:82:A4:09:1C:1E:9C:AD:D6:1A:3E:C0:C1:21:B6:5D:5C:25:F1:5C:31:40:C1:63:8D"]
+      }
+    }]
